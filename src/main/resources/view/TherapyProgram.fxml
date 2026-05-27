@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<?import javafx.scene.control.Label?>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1300.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.orm_project.controller.TherapyProgramController">
+   <children>
+      <Label layoutX="333.0" layoutY="30.0" prefHeight="43.0" prefWidth="380.0" style="-fx-background-color: #3b86d1;" />
+      <Text fill="#ede4e4" layoutX="397.0" layoutY="59.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Therapy Program Management">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <TextArea layoutX="31.0" layoutY="106.0" prefHeight="299.0" prefWidth="909.0" />
+      <Text layoutX="56.0" layoutY="143.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Program ID:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtProgramId" layoutX="166.0" layoutY="127.0" prefHeight="30.0" prefWidth="241.0" />
+      <Text layoutX="56.0" layoutY="197.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Program Name:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtProgramName" layoutX="166.0" layoutY="176.0" prefHeight="30.0" prefWidth="241.0" />
+      <Text layoutX="56.0" layoutY="252.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Duration:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtDuration" layoutX="166.0" layoutY="235.0" prefHeight="30.0" prefWidth="241.0" />
+      <Text layoutX="56.0" layoutY="312.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fee:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="547.0" layoutY="147.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TextArea fx:id="txtDescription" layoutX="635.0" layoutY="129.0" prefHeight="123.0" prefWidth="265.0" />
+      <Button layoutX="311.0" layoutY="366.0" mnemonicParsing="false" onAction="#handleSaveProgram" prefHeight="30.0" prefWidth="96.0" style="-fx-background-color: #12e663;" text="Save" textFill="#fbf4f4">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="437.0" layoutY="369.0" mnemonicParsing="false" onAction="#handleUpdateProgram" prefHeight="30.0" prefWidth="96.0" style="-fx-background-color: #9117b0;" text="Update" textFill="#f2e7e7">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="559.0" layoutY="369.0" mnemonicParsing="false" onAction="#handleDeleteProgram" prefHeight="30.0" prefWidth="96.0" style="-fx-background-color: #b0173b;" text="Delete" textFill="#ebe4e4">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="692.0" layoutY="369.0" mnemonicParsing="false" onAction="#handleResetProgram" prefHeight="30.0" prefWidth="96.0" style="-fx-background-color: #8c7e82;" text="Clear" textFill="#ebe1e1">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txtFee" layoutX="166.0" layoutY="294.0" prefHeight="30.0" prefWidth="241.0" />
+      <Text layoutX="523.0" layoutY="287.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Therapist:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <ComboBox fx:id="cmbTherapist" layoutX="638.0" layoutY="269.0" prefWidth="150.0" />
+      <TableView fx:id="tblPrograms" layoutX="30.0" layoutY="426.0" prefHeight="200.0" prefWidth="909.0">
+        <columns>
+          <TableColumn fx:id="colProgramId" prefWidth="137.33333778381348" text="Program ID" />
+          <TableColumn fx:id="colProgramName" prefWidth="180.00001525878906" text="Program Name" />
+            <TableColumn fx:id="colDuration" prefWidth="116.0" text="Duration" />
+            <TableColumn fx:id="colFee" prefWidth="136.66665649414062" text="Fee" />
+            <TableColumn fx:id="colDescription" prefWidth="188.66668701171875" text="Description" />
+            <TableColumn fx:id="colTherapist" prefWidth="147.99995930989587" text="Therapist" />
+        </columns>
+      </TableView>
+      <Text layoutX="539.0" layoutY="320.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Search by ID:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="816.0" layoutY="369.0" mnemonicParsing="false" onAction="#handleSearchProgram" prefHeight="30.0" prefWidth="96.0" style="-fx-background-color: #1a87c7;" text="Search" textFill="#ede1e1">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txtSearchProgramId" layoutX="639.0" layoutY="303.0" prefHeight="30.0" prefWidth="265.0" />
+   </children>
+</AnchorPane>

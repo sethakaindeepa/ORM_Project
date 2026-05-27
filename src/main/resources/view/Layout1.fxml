@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.orm_project.controller.LayoutController">
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="600.0" prefWidth="200.0" style="-fx-background-color: #ffffff;" BorderPane.alignment="TOP_CENTER">
+         <children>
+            <ImageView fx:id="topImage" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/ChatGPT%20Image%20May%2013,%202026,%2007_26_16%20AM.png" />
+               </image>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </ImageView>
+            <Button fx:id="homepage" mnemonicParsing="false" onAction="#openDashboard" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #2D9CFF;" text="🏠 Dashboard" textFill="#f2eeee">
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="therapists" mnemonicParsing="false" onAction="#manageTherapists" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #38C6B5;" text="👨‍⚕️ Therapists" textFill="#f6ebeb">
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="therapyPrograms" mnemonicParsing="false" onAction="#managePrograms" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #8B5CF6;" text="📖 Therapy Programs" textFill="#efe9e9">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="patients" mnemonicParsing="false" onAction="#registerOnhand" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #F5A623;" text="👤 Patients" textFill="#efe8e8">
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="sessions" mnemonicParsing="false" onAction="#manageSessions" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #EC4899;" text="📅 Therapy Sessions" textFill="#ede7e7">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="payments" mnemonicParsing="false" onAction="#managePayments" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #2CB1BC;" text="💳 Payments" textFill="#ebe2e2">
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="reports" mnemonicParsing="false" onAction="#viewReports" prefHeight="39.0" prefWidth="171.0" style="-fx-background-color: #6366F1;" text="📊 Reports" textFill="#f4f2f2">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <ImageView fx:id="bottomImage" fitHeight="233.0" fitWidth="173.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/ChatGPT%20Image%20May%2013,%202026,%2008_03_15%20AM.png" />
+               </image>
+            </ImageView>
+         </children>
+      </VBox>
+   </left>
+   <right>
+      <AnchorPane fx:id="mainContent" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </right>
+</BorderPane>

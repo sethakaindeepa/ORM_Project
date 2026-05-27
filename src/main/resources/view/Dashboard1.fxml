@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<AnchorPane prefHeight="700.0"
+            prefWidth="1300.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="lk.ijse.orm_project.controller.DashboardController"
+            stylesheets="@../view/Dashboard.css">
+
+    <children>
+
+        <Label layoutX="370.0"
+               layoutY="30.0"
+               prefHeight="60.0"
+               prefWidth="550.0"
+               text="Medical Center Dashboard"
+               alignment="CENTER"
+               style="-fx-background-color: linear-gradient(to right,#2f80ed,#56ccf2);
+                      -fx-background-radius: 30;
+                      -fx-text-fill: white;
+                      -fx-font-size: 30;
+                      -fx-font-weight: bold;" />
+
+        <HBox spacing="50"
+              layoutX="230"
+              layoutY="180">
+
+            <VBox styleClass="dashboard-card">
+
+                <Label text="Total Patients"
+                       styleClass="card-title"/>
+
+                <Label fx:id="lblTotalPatients"
+                       text="0"
+                       styleClass="card-value"/>
+
+            </VBox>
+
+            <VBox styleClass="dashboard-card">
+
+                <Label text="Today's Sessions"
+                       styleClass="card-title"/>
+
+                <Label fx:id="lblTodaySessions"
+                       text="0"
+                       styleClass="card-value"/>
+
+            </VBox>
+
+            <VBox styleClass="dashboard-card">
+
+                <Label text="Active Therapists"
+                       styleClass="card-title"/>
+
+                <Label fx:id="lblActiveTherapists"
+                       text="0"
+                       styleClass="card-value"/>
+
+            </VBox>
+
+        </HBox>
+        <VBox layoutX="100" layoutY="350" prefWidth="950" prefHeight="280"
+              style="-fx-background-color: white; -fx-border-color: #cdeff1; -fx-border-radius: 15; -fx-background-radius: 15; -fx-padding: 15;">
+
+            <Label text="Today's Appointments"
+                   style="-fx-font-size: 22; -fx-font-weight: bold; -fx-text-fill: #7dd3d8;" />
+
+            <TableView fx:id="tblTodayAppointments"
+                       prefHeight="230"
+                       prefWidth="920">
+
+                <columns>
+                    <TableColumn fx:id="colSessionId"
+                                 text="ID"
+                                 prefWidth="100"/>
+
+                    <TableColumn fx:id="colPatient"
+                                 text="Patient"
+                                 prefWidth="180"/>
+
+                    <TableColumn fx:id="colTherapist"
+                                 text="Therapist"
+                                 prefWidth="180"/>
+
+                    <TableColumn fx:id="colTime"
+                                 text="Time"
+                                 prefWidth="150"/>
+
+                    <TableColumn fx:id="colProgram"
+                                 text="Program"
+                                 prefWidth="180"/>
+
+                    <TableColumn fx:id="colStatus"
+                                 text="Status"
+                                 prefWidth="120"/>
+                </columns>
+
+            </TableView>
+        </VBox>
+    </children>
+
+</AnchorPane>
